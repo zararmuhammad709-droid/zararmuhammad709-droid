@@ -1,16 +1,45 @@
-## Hi there 👋
+# Muhammad Zarar
 
-<!--
-**zararmuhammad709-droid/zararmuhammad709-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer vision researcher in training · Machine Learning Intern · BS Artificial Intelligence**
 
-Here are some ideas to get you started:
+I study what happens when a model is confidently wrong — and how to make it notice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 BS Artificial Intelligence, COMSATS University Islamabad (2024–2028)
+- 💼 Machine Learning Intern at ITSimplera Solutions (since November 2026)
+- 🔭 Researching long-term occlusion recovery for efficient visual tracking, supervised by Dr Usman Yaseen
+- 📍 Islamabad, Pakistan
+- 🔗 [LinkedIn](https://www.linkedin.com/in/muhammad-zarar-ai)
+
+---
+
+## Research focus
+
+**Long-term occlusion recovery in Siamese visual tracking.**
+
+Extending SiamABC (WACV 2025) so a tracker can detect that it has lost its target, search for it again, and verify the recovery instead of drifting silently. A key finding so far: the tracker's classification score saturates near **0.997 even when the target is fully occluded**, so confidence alone cannot be trusted as a lost-target signal. Six recovery variants evaluated on LaSOT so far; the latest beats its same-run baseline (**mean IoU 0.598 vs 0.573**). Manuscript in preparation.
+
+## Featured work
+
+| Project | What it does | Result |
+|---|---|---|
+| [Credit Card Customer Segmentation](https://github.com/zararmuhammad709-droid/credit-card-customer-segmentation) | Unsupervised segmentation of 8,950 card holders with K-Means and hierarchical clustering | 4 actionable customer segments with business recommendations |
+| [AgriPak — Low-Yield Risk Prediction](https://github.com/zararmuhammad709-droid/agripak-low-yield-risk) | Early identification of low-yield crop risk from 50,000 agricultural records | 91.87% baseline accuracy |
+| [Steel Energy PCA Dashboard](https://github.com/zararmuhammad709-droid/steel-energy-pca-dashboard) | Dimensionality reduction and exploration of industrial energy-consumption data | PCA structure visualised in an interactive dashboard |
+
+**Also built:** RetinaScan, an EfficientNet-based diabetic-retinopathy screening prototype (FastAPI backend, Flutter app, Grad-CAM explanations, referral threshold chosen for 95% sensitivity) and CampusMart, a multi-vendor campus marketplace with atomic stock reservation verified under concurrent load.
+
+## Toolbox
+
+**Languages:** Python · C++ · SQL · JavaScript/TypeScript
+**ML & vision:** PyTorch · Scikit-learn · OpenCV · Pandas · NumPy · Matplotlib · Seaborn
+**Systems:** Linux · Git & GitHub · FastAPI · Node.js · PostgreSQL · Flutter
+
+## How I work
+
+- Numbers before claims: every project reports the metric, the baseline, and the failure cases.
+- A small improvement I can defend beats a large one I cannot.
+- Negative results are results — four of my six tracking variants scored below baseline, and each one narrowed the design space.
+
+---
+
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/muhammad-zarar-ai) or at zararmuhammad709@gmail.com
